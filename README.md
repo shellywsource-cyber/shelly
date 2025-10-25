@@ -1,0 +1,2 @@
+# shelly
+Automated file organizer
